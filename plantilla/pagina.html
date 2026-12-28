@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="theme-color" content="#1C1B22"><link rel="icon" href="../icona-192.png"><link rel="apple-touch-icon" href="../icona-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cercador d'ajuts</title>
+<style>
+:root{--accent:#A3154F;--fosc:#7C0F3B;--tinta:#1C1B22;--sec:#55525E;--linia:#D3D0DA;--suau:#F4F2F6}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--tinta);font:16px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--tinta);color:#fff;padding:16px 24px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+h1{font-size:22px;font-weight:600;margin:0;flex:1}
+button,.boto{font:inherit;cursor:pointer;border-radius:4px;border:1px solid #85818F;background:#fff;color:var(--tinta);padding:6px 12px;text-decoration:none;white-space:nowrap}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#cerca{background:var(--accent);border-color:#fff;color:#fff;font-weight:600;font-size:17px;padding:9px 26px}
+#cerca:hover{background:var(--fosc)}#cerca:disabled{background:var(--sec);cursor:wait}
+main{max-width:1080px;margin:0 auto;padding:16px 24px 60px}
+#info{color:var(--sec);min-height:24px}
+.avis{background:var(--suau);border:1px solid var(--linia);padding:8px 12px;margin:10px 0;border-radius:4px}
+#perfils{display:flex;gap:4px;border-bottom:2px solid var(--tinta);margin:14px 0 12px;flex-wrap:wrap}
+#perfils button{border:0;border-radius:6px 6px 0 0;background:var(--suau);font-size:18px;font-weight:600;padding:9px 20px}
+#perfils button[aria-pressed=true]{background:var(--tinta);color:#fff}
+#pestanyes{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+#pestanyes button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.eines{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;align-items:end}
+.eines label{display:grid;gap:2px;font-size:14px;color:var(--sec);flex:1 1 200px;min-width:0}
+.eines input,.eines select{font:inherit;font-size:16px;color:var(--tinta);width:100%;padding:6px 10px;border:1px solid #85818F;border-radius:4px;background:#fff;height:38px}
+.eines button{height:38px}#peu{color:var(--sec);font-size:14px;margin-top:22px}
+.apartat{margin:0 0 20px;color:inherit}.apartat summary{font-size:19px;font-weight:600;cursor:pointer;padding:6px 0}.apartat>p{margin:0 0 10px;color:var(--sec)}
+.etq.gen{background:var(--suau);color:var(--tinta)}
+article{border:1px solid var(--linia);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+article h2{font-size:17px;line-height:1.35;font-weight:600;margin:0 0 4px;overflow-wrap:anywhere}
+article h2 a{color:var(--accent);text-decoration:none}article h2 a:hover{text-decoration:underline}
+.organ{color:var(--sec);font-size:14px}
+.dades{display:flex;flex-wrap:wrap;gap:4px 26px;margin:8px 0}
+.dades b{font-weight:600}
+.etq{display:inline-block;font-size:13px;font-weight:600;border-radius:3px;padding:1px 7px;margin-right:6px;background:var(--tinta);color:#fff}
+.etq.nova{background:var(--accent)}
+.peu{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px}
+.peu a{color:var(--accent)}.peu button{font-size:14px;padding:3px 10px}.peu .esp{flex:1}
+.recursos{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.recursos a{display:grid;gap:3px;align-content:start;border:1px solid var(--linia);border-radius:6px;padding:12px 14px;text-decoration:none;color:var(--sec);font-size:15px}
+.recursos a:hover{border-color:var(--accent)}.recursos b{color:var(--accent);font-weight:600;font-size:16px}
+#llista>h3{font-size:19px;font-weight:600;margin:22px 0 10px}
+.motius{color:var(--sec);font-size:13px;margin-top:6px}
+details{margin-top:26px;color:var(--sec)}td,th{text-align:left;padding:3px 16px 3px 0;vertical-align:top}
+@media(max-width:600px){main,header{padding-left:16px;padding-right:16px}#perfils button{font-size:16px;padding:8px 12px}}
+</style></head><body>
+<header><h1 id="titol">Cercador d'ajuts</h1></header>
+<main>
+<div id="info" role="status"></div><div id="avisos"></div>
+<nav id="perfils" aria-label="Perfil"></nav>
+<nav id="pestanyes" aria-label="Estat"></nav>
+<div class="eines">
+<label>Filtra per text<input id="filtre" type="search" placeholder="Títol, organisme..."></label>
+<label>On vius?<select id="lloc"></select></label>
+<label>Mostra<select id="tipus"><option value="">Ajuts i concursos</option><option value="ajuts">Només ajuts</option><option value="concursos">Només concursos i premis</option></select></label>
+<button id="exporta">Exporta a Excel</button></div>
+<div id="llista"></div>
+<details><summary>Fonts consultades</summary><table id="fonts"></table></details>
+<p id="peu">Dades oficials de la BDNS, la Generalitat, el BOE i la Plataforma de contractació. La cerca es fa cada matí. Comprova sempre el termini i els requisits a les bases. Les marques es guarden només en aquest dispositiu.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const PESTANYES=[["oberta","Obertes"],["propera","Properes"],["revisar","Termini per revisar"],["noticia","Notícies i BOE"],["contracte","Contractes públics"],["prevista","Previstes"],["tancada","Tancades"],["interessa","M'interessen"],["descartada","Descartades"],["recurs","Recursos"]];
+const EXPLICA={contracte:"Ajuntaments i altres organismes que busquen algú per fer aquesta feina. No són ajuts: s'hi presenta una oferta. Mira als plecs quina solvència i quins documents demanen.",
+ prevista:"Convocatòries ja tancades que solen repetir-se cada any. La data és una previsió segons l'última edició: no està confirmada.",
+ tancada:"Convocatòries tancades. Les que se solen repetir són a «Previstes».",
+ revisar:"La convocatòria no informa d'una data de tancament. Cal mirar la fitxa o les bases."};
+let dades={ajuts:[],resum:[],perfils:[]},pestanya="oberta",perfil="autonoms";
+const INICI=/*INICI*/null||{};
+// Preferencies d'aquest navegador; si no es poden desar, la pagina funciona igual
+const recorda=(k,v)=>{try{localStorage.setItem((INICI.carpeta||"")+":"+k,v)}catch(e){}},recupera=k=>{try{return localStorage.getItem((INICI.carpeta||"")+":"+k)||""}catch(e){return ""}};
+perfil=recupera("perfil");let lloc=recupera("lloc");
+const net=t=>(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+function passa(a){
+ const q=net($("filtre").value),t=$("tipus").value;
+ if(t==="ajuts"&&a.concurs||t==="concursos"&&!a.concurs)return false;
+ return !q||net(a.titol+" "+a.organ).includes(q)}
+const especific=a=>!!a.perfils[perfil],general=a=>!especific(a)&&!!a.perfils.autonoms&&!a.concurs;
+function aProp(a){const l=dades.llocs.find(l=>l.nom===lloc);if(!l||a.espanya)return false;
+ const o=" "+net(a.organ_complet)+" ";return l.textos.some(t=>t[0]==="="?net(a.municipi)===net(t):o.includes(" "+net(t)+" "))}
+// Apartats de la llista, de mes a menys proper. Cada convocatoria va al primer que la reconeix
+const APARTATS=[
+ ["A prop teu",aProp],
+ ["De l'Estat espanyol",a=>a.estatal],
+ ["Concursos i premis de Catalunya",a=>a.concurs&&!a.espanya],
+ ["Per a tot Catalunya",a=>!a.local&&!a.espanya],
+ ["Concursos de la resta d'Espanya",a=>a.espanya&&a.concurs,"Molts accepten gent de fora, però alguns són només per a veïns o estudiants. Mira-ho a les bases."],
+ ["Ajuts d'altres comunitats",a=>a.espanya,"Normalment cal tenir-hi l'activitat. Serveixen sobretot per saber què s'està fent."],
+ ["D'altres municipis i comarques de Catalunya",()=>true,"Normalment cal viure-hi o tenir-hi l'activitat."]];
+// Crea elements amb textContent: el text de les webs mai s'interpreta com a HTML
+function el(tag,attrs,...fills){const e=document.createElement(tag);for(const k in attrs||{}){if(k==="class")e.className=attrs[k];else if(k.startsWith("on"))e[k]=attrs[k];else e.setAttribute(k,attrs[k])}e.append(...fills.filter(f=>f!=null));return e}
+const data=t=>t?t.split("-").reverse().join("/"):null;
+const euros=n=>Math.round(n).toString().replace(/\B(?=(\d{3})+$)/g,".")+" €";
+const dies=t=>{const [a,m,d]=t.split("-").map(Number);const ara=new Date();return Math.round((Date.UTC(a,m-1,d)-Date.UTC(ara.getFullYear(),ara.getMonth(),ara.getDate()))/864e5)};
+const enllac=(u,t)=>el("a",{href:u,target:"_blank",rel:"noopener noreferrer"},t);
+const pertany=(a,p)=>p==="interessa"||p==="descartada"?a.marca===p:a.marca!=="descartada"&&(p==="prevista"?!!a.previsio:p==="tancada"?a.estat===p&&!a.previsio&&!a.contracte:a.estat===p);
+const MESOS=["gener","febrer","març","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"];
+const mes=t=>{const [a,m]=t.split("-");return MESOS[m-1]+" del "+a};
+function termini(a){
+ if(a.detall_pendent)return "no s'ha pogut llegir la fitxa";
+ if(a.fi){const d=dies(a.fi);return data(a.fi)+(a.fi_segons_text?" segons el text":"")+(d===0?" (avui)":d>0?` (${d===1?"queda 1 dia":"queden "+d+" dies"})`:"")}
+ if(a.oberta_permanent)return "obert tot l'any, sense data de tancament";
+ return a.text_termini||"no informat"}
+function targeta(a){
+ const d=el("div",{class:"dades"});const camp=(n,v)=>{if(v)d.append(el("span",null,el("b",null,n+": "),v))};
+ if(a.es_noticia)camp("Publicat",data(a.publicacio));
+ else{if(a.previsio)camp("Previsió","podria obrir cap a "+mes(a.previsio));camp(a.previsio?"Última edició":"Obertura",a.previsio?`${data(a.inici)||"publicada el "+data(a.publicacio)}${a.fi?" - "+data(a.fi):""}`:data(a.inici));if(!a.previsio)camp(a.contracte?"Ofertes fins al":"Termini",termini(a));camp(a.contracte?"Pressupost sense IVA":a.concurs?"Dotació total":"Pressupost total",a.pressupost?euros(a.pressupost):null);camp("Ajut",a.instrument)}
+ const bm=(m,t,desfer)=>el("button",{onclick:()=>marca(a,a.marca===m?"":m)},a.marca===m?desfer:t);
+ return el("article",null,
+  el("h2",null,a.nova?el("span",{class:"etq nova"},"Nova"):null,a.concurs?el("span",{class:"etq"},"Concurs o premi"):null,perfil!=="autonoms"&&general(a)?el("span",{class:"etq gen"},"Per a autònoms en general"):null,a.url?enllac(a.url,a.titol):a.titol),
+  el("div",{class:"organ"},a.organ),d,
+  el("div",{class:"peu"},a.url_bases?enllac(a.url_bases,"Bases reguladores"):null,a.url_diari?enllac(a.url_diari,"Diari oficial"):null,a.url_seu?enllac(a.url_seu,"Seu electrònica"):null,
+   el("span",{class:"esp"}),bm("interessa","M'interessa","Treu de M'interessen"),bm("descartada","Descarta","Recupera")),
+  el("div",{class:"motius"},(x=>`Puntuació ${x.punts}: ${x.motius.join(", ")}`)(a.perfils[perfil]||a.perfils.autonoms)))}
+let marques={};try{marques=JSON.parse(recupera("marques")||"{}")}catch(e){}
+function marca(a,m){a.marca=m;if(m)marques[a.clau]=m;else delete marques[a.clau];recorda("marques",JSON.stringify(marques));pinta()}
+function pinta(){
+ if(!dades.perfils.some(p=>p.id===perfil)&&dades.perfils.length)perfil=dades.perfils[0].id;
+ $("perfils").replaceChildren(...dades.perfils.map(p=>el("button",{"aria-pressed":p.id===perfil,onclick:()=>{perfil=p.id;if(pestanya==="contracte")pestanya="oberta";recorda("perfil",perfil);pinta()}},p.nom)));
+ const meus=dades.ajuts.filter(a=>(especific(a)||general(a))&&passa(a));
+ $("pestanyes").replaceChildren(...PESTANYES.map(([p,t])=>el("button",{"aria-pressed":p===pestanya,onclick:()=>{pestanya=p;pinta()}},p==="recurs"?t:`${t} (${meus.filter(a=>pertany(a,p)).length})`)).filter((b,i)=>PESTANYES[i][0]!=="contracte"||dades.ajuts.some(a=>a.contracte&&a.perfils[perfil])));
+ const punts=a=>(a.perfils[perfil]||a.perfils.autonoms).punts;
+ const l=meus.filter(a=>pertany(a,pestanya)).sort((a,b)=>(b.nova-a.nova)||(pestanya==="prevista"?(a.previsio||"").localeCompare(b.previsio||""):0)||(pestanya==="noticia"?(b.publicacio||"").localeCompare(a.publicacio||""):0)||punts(b)-punts(a)||(a.fi||"9").localeCompare(b.fi||"9"));
+ const c=[];
+ if(pestanya==="recurs"){
+  const m=dades.recursos.filter(x=>x.perfils.includes(perfil)&&(!x.lloc||x.lloc===lloc)&&(!net($("filtre").value)||net(x.nom+" "+x.text).includes(net($("filtre").value))));
+  c.push(el("p",null,"Enllaços útils a un clic. S'obren al navegador."));
+  for(const g of [...new Set(m.map(x=>x.grup))])c.push(el("h3",null,g),el("div",{class:"recursos"},...m.filter(x=>x.grup===g).map(x=>el("a",{href:x.url,target:"_blank",rel:"noopener noreferrer"},el("b",null,x.nom),el("span",null,x.text)))))}
+ else if(!l.length)c.push(el("p",null,"Cap resultat en aquest apartat."));
+ else{
+  if(EXPLICA[pestanya])c.push(el("p",null,EXPLICA[pestanya]));
+  if(!["contracte","noticia"].includes(pestanya)&&perfil!=="autonoms"&&!l.some(especific))c.push(el("p",null,"No n'hi ha cap d'específica d'aquest perfil. Aquestes són per a qualsevol autònom."));
+  if(pestanya==="noticia"||pestanya==="contracte")c.push(...l.map(targeta));
+  else{let resta=l;for(const [t,f,nota] of APARTATS){const g=resta.filter(f);resta=resta.filter(a=>!f(a));if(!g.length)continue;
+   g.sort((a,b)=>(b.nova-a.nova)||(pestanya==="prevista"?a.previsio.localeCompare(b.previsio):0)||(especific(b)-especific(a))||punts(b)-punts(a)||(a.fi||"9").localeCompare(b.fi||"9"));
+   c.push(el("details",{class:"apartat",open:""},el("summary",null,`${t} (${g.length})`),nota?el("p",null,nota):null,...g.map(targeta)))}}}
+ $("llista").replaceChildren(...c);
+ $("avisos").replaceChildren(...dades.resum.filter(r=>r.error).map(r=>el("div",{class:"avis"},el("b",null,r.nom+": "),r.error)));
+ $("fonts").replaceChildren(el("tr",null,el("th",null,"Font"),el("th",null,"Revisades"),el("th",null,"Seleccionades")),...dades.resum.map(r=>el("tr",null,el("td",null,r.nom),el("td",null,String(r.revisades)),el("td",null,String(r.seleccionades)))));
+}
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+async function carrega(){
+ const r=await fetch("../dades.json",{cache:"no-cache"});if(!r.ok)throw 0;dades=await r.json();
+ document.title=$("titol").textContent=dades.titol;
+ if(!perfil)perfil=INICI.perfil||"autonoms";
+ if(!lloc)lloc=INICI.lloc||"tot";
+ $("lloc").replaceChildren(...[...dades.llocs.map(l=>[l.nom,l.nom]),["tot","Un altre lloc"]].map(([v,t])=>el("option",{value:v},t)));$("lloc").value=lloc;
+ if(!$("lloc").value)$("lloc").value=lloc="tot";
+ // Novetat: ha sortit despres de l'ultim dia que es va obrir la pagina (la primera vegada, l'ultima setmana)
+ const avui=iso(new Date());let v={};try{v=JSON.parse(recupera("visita")||"{}")}catch(e){}
+ if(v.avui!==avui){v={avui,anterior:v.avui||iso(new Date(Date.now()-7*864e5))};recorda("visita",JSON.stringify(v))}
+ for(const a of dades.ajuts){
+  a.marca=marques[a.clau]||"";
+  a.nova=a.vist>v.anterior&&a.vist!==dades.data_base;
+  // Si les dades son d'ahir, les que han vencut avui ja no surten com a obertes
+  if(["oberta","contracte"].includes(a.estat)&&a.fi&&a.fi<avui)a.estat="tancada";
+  if(a.estat==="propera"&&a.inici<=avui)a.estat="oberta"}
+ pinta();
+ const n=dades.ajuts.filter(a=>a.nova&&(a.perfils[perfil]||a.perfils.autonoms)).length,dia=dades.darrera_cerca.slice(0,10);
+ $("info").textContent=`Actualitzat el ${data(dia)}. ${n===0?"Cap novetat des de l'última visita.":n===1?"1 novetat.":n+" novetats."}`;
+ if(dies(dia)<-3)$("avisos").prepend(el("div",{class:"avis"},"Fa dies que la cerca no s'actualitza. Pot ser que hi faltin convocatòries noves."))}
+$("exporta").onclick=()=>{
+ // Un text que comenci per = + - @ podria executar-se com a formula a l'Excel
+ const camp=v=>{let t=String(v??"");if(/^[=+\-@]/.test(t))t="'"+t;return '"'+t.replace(/"/g,'""')+'"'};
+ const f=dades.ajuts.filter(a=>a.marca!=="descartada"&&(especific(a)||general(a))).map(a=>[a.estat,a.marca,a.titol,a.organ,data(a.inici),data(a.fi),a.text_termini,a.pressupost==null?"":String(a.pressupost).replace(".",","),a.instrument,a.url,a.url_bases]);
+ const t=[["Estat","Marca","Títol","Organisme","Obertura","Tancament","Termini (text)","Pressupost","Tipus d'ajut","Fitxa","Bases"],...f].map(x=>x.map(camp).join(";")).join("\r\n");
+ const u=URL.createObjectURL(new Blob(["\uFEFF"+t],{type:"text/csv"}));el("a",{href:u,download:"ajuts.csv"}).click();setTimeout(()=>URL.revokeObjectURL(u),5000)};
+$("filtre").oninput=$("tipus").onchange=pinta;$("lloc").onchange=()=>{lloc=$("lloc").value;recorda("lloc",lloc);pinta()};
+carrega().catch(()=>{$("info").textContent="No s'han pogut carregar les dades. Comprova la connexió i torna-ho a provar."});
+</script></body></html>

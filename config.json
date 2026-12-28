@@ -1,0 +1,339 @@
+{
+  "mesos_enrere": 13,
+  "puntuacio_minima": 4,
+  "dies_noticies": 60,
+  "url_bdns": "https://www.infosubvenciones.es/bdnstrans",
+  "url_raisc": "https://analisi.transparenciacatalunya.cat/resource/khxn-nv6a.json",
+  "titol": "Cercador d'ajuts i concursos",
+  "_ajuda_llocs": "Lloc inicial i textos que identifiquen els organismes propers.",
+  "_ajuda_pagines": "Cada pagina te el seu enllac: .../vall-fosca/ i .../barcelona/",
+  "pagines": [
+    { "carpeta": "vall-fosca", "lloc": "La Vall Fosca", "perfil": "drons" },
+    { "carpeta": "barcelona", "lloc": "Barcelona", "perfil": "disseny" }
+  ],
+  "llocs": [
+    {
+      "nom": "La Vall Fosca",
+      "textos": [
+        "cabdella",
+        "capdella",
+        "pallars jussa",
+        "diputacion prov de lleida"
+      ]
+    },
+    {
+      "nom": "Barcelona",
+      "textos": [
+        "=barcelona",
+        "diputacion prov de barcelona",
+        "area metropolitana de barcelona"
+      ]
+    }
+  ],
+  "_ajuda_consultes": "Codis de la BDNS. Beneficiari 3: autonoms i pimes; 1: persones fisiques. Regions 49-53: Catalunya i les quatre provincies. Administracio C: Estat",
+  "consultes_bdns": {
+    "Estat": "tipoAdministracion=C&tiposBeneficiario=3",
+    "Catalunya, autònoms i pimes": "regiones=49,50,51,52,53&tiposBeneficiario=3",
+    "Catalunya, persones físiques": "regiones=49,50,51,52,53&tiposBeneficiario=1",
+    "Estat, persones físiques": "tipoAdministracion=C&tiposBeneficiario=1"
+  },
+  "_ajuda_espanya": "Paraules que es busquen a tot Espanya. De fora de Catalunya nomes es queden concursos i premis, i els ajuts que contenen alguna paraula de 'ajuts_espanya'",
+  "cerques_espanya": [
+    "cartel",
+    "carteles",
+    "cartell",
+    "logotipo",
+    "diseño",
+    "ilustración",
+    "cómic",
+    "mural",
+    "artes visuales",
+    "artes plásticas",
+    "drones",
+    "no tripulados",
+    "aeronaves",
+    "vídeo",
+    "videos",
+    "audiovisual",
+    "audiovisuales",
+    "cortometrajes",
+    "curtmetratges"
+  ],
+  "puntuacio_espanya": 5,
+  "organs_exclosos": [
+    "ceuta",
+    "melilla"
+  ],
+  "fonts_extra": [
+    {
+      "nom": "BOE - Ayudas",
+      "tipus": "rss",
+      "url": "https://www.boe.es/rss/canal.php?c=ayudas"
+    },
+    {
+      "nom": "BOE - Premios",
+      "tipus": "rss",
+      "url": "https://www.boe.es/rss/canal.php?c=premios"
+    },
+    {
+      "nom": "PIMEC - Notícies",
+      "tipus": "pagina",
+      "url": "https://www.pimec.org/ca/actualitat/noticies"
+    }
+  ],
+  "_ajuda_paraules": "Cada paraula suma o resta punts si surt al titol. Es compara sense accents i per inici de paraula: 'emprened' troba emprenedor, emprenedoria... Amb '=' al davant ha de ser la paraula exacta",
+  "perfils": {
+    "autonoms": {
+      "nom": "Autònoms",
+      "paraules": {
+        "autonom": 5, "treball autonom": 2, "tiquet rural": 5, "desenvolupament local participat": 5, "=leader": 3, "autoocupacio": 5,
+        "autocupacio": 5, "auto ocupacio": 5, "autoempleo": 5, "emprened": 4, "=empren": 4, "emprended": 4,
+        "emprendimiento": 4, "microempres": 4, "consolida t": 4, "professionals liberals": 4, "pime": 3, "pyme": 3,
+        "petites empreses": 3, "activitat economica": 3, "activitats economiques": 3, "actividad economica": 3, "actividades economicas": 3, "activitat empresarial": 3,
+        "actividades empresariales": 3, "iniciatives empresarials": 3, "creacio d empreses": 4, "creacion de empresa": 3, "noves empreses": 3, "nuevas empresas": 4,
+        "nova empresa": 3, "promocio economica": 3, "promocion economica": 3, "teixit empresarial": 3, "teixit productiu": 3, "digitalitza": 3,
+        "digitaliza": 3, "transformacio digital": 3, "transformacion digital": 3, "kit digital": 5, "pagament unic": 3, "pago unico": 3,
+        "quota": 2, "cuota": 2, "contracte indefinit": 3, "ocupacio": 1, "empreses": 1, "empresas": 1,
+        "comunitat autonoma": -5, "comunidad autonoma": -5, "comunitats autonomes": -5, "comunidades autonomas": -5, "ciudad autonoma": -9, "organisme autonom": -6,
+        "organismo autonomo": -5, "universitat autonoma": -9, "autonomia personal": -12, "navales autonomas": -12, "investigador": -5, "doctora": -6,
+        "agrari": -5, "agricol": -5, "agricultur": -5, "cinematogra": -6, "visita feria": -3, "ico crecimiento y expansion": 5,
+        "avales para pymes": 3, "auto+": 4, "icex next": 4, "agricola": -5, "pesca": -6
+      }
+    },
+    "disseny": {
+      "nom": "Disseny gràfic",
+      "paraules": {
+        "disseny": 5, "diseno": 5, "grafic": 4, "il lustraci": 5, "ilustraci": 5, "cartell": 5,
+        "=cartel": 5, "carteles": 5, "kartel": 5, "cartaz": 5, "carteis": 5, "cartelleria": 3,
+        "logotip": 5, "imatge grafica": 5, "mascota": 4, "mural": 4, "portada": 3, "=comic": 4,
+        "grafit": 3, "creativ": 4, "creador": 4, "creacio artistica": 3, "arts visuals": 5, "artes visuales": 5,
+        "arts plastiques": 4, "artes plasticas": 4, "industries culturals": 5, "industrias culturales": 5, "empreses culturals": 4, "cultura": 2,
+        "cultural": 1, "artist": 3, "artesan": 3, "fotograf": 3, "videojoc": 3, "multimedia": 3,
+        "animacio": 2, "editorial": 2, "publicacions": 1, "registre de marca": 3, "marques": 2, "marcas": 2,
+        "audiovisual": 1, "cultura popular": -6, "tradicional": -5, "music": -5, "teatr": -6, "dansa": -6,
+        "discografi": -8, "patrimoni": -4, "conjunt historic": -6, "arqueolog": -7, "museu": -4, "biblioteq": -5,
+        "cinematogra": -7, "llargmetratge": -9, "televisi": -6, "espectacl": -5, "festival": -4, "obres audiovisuals": -3,
+        "consum cultural": -4, "consum culturals": -4, "habits": -3, "relatos": -3, "relats": -3, "editors": -3,
+        "=diari": -4, "periodiques": -3, "periodicas": -3, "agroturis": -6, "promocion de la fotografia": 3, "arte contemporaneo": 4
+      }
+    },
+    "drons": {
+      "nom": "Vídeo i drons",
+      "paraules": {
+        "dron": 9, "=uas": 6, "rpas": 6, "no tripulad": 9, "no tripulat": 9, "aeronau": 4,
+        "fotografia aeria": 6, "fotografia aerea": 6, "video": 5, "videoclip": 3, "reels": 5, "audiovisual": 4,
+        "cortometraj": 5, "curtmetratg": 5, "documentals": 3, "documentales": 3, "creadores de contenido": 5, "creadors de contingut": 5,
+        "xarxes socials": 2, "redes sociales": 2, "filmaci": 4, "cinema rural": 4, "turisme rural": 2, "turismo rural": 2,
+        "promocio turistica": 2, "promocion turistica": 2, "industries culturals": 4, "industrias culturales": 4, "creadors": 2, "videovigil": -20,
+        "videojoc": -15, "videojueg": -15, "videopodcast": -3, "video mapping": -5, "videomapping": -15, "videogr": -5,
+        "guion": -4, "llargmetratge": -9, "largometraje": -9, "peliculas": -6, "ficcio": -5, "animacio": -5,
+        "subtitulacio": -9, "laboratoris": -5, "festivals": -4, "organizacion": -4, "=salas": -6, "=sales": -6,
+        "habits": -6, "investigacio sobre": -9, "bibliog": -9, "biblioteq": -9, "instruments de descripcio": -9, "cluster": -9,
+        "academia": -9, "parc audiovisual": -9, "versio original": -3, "televisio": -5, "federacion": -5, "policia": -9,
+        "universitat": -6, "universidad": -3, "centros educativos": -9, "escolar": -6, "fallo del jurado": -9, "relatos": -3,
+        "relats": -3, "patrimonio historico": -9, "museu": -5, "museo": -5, "exposiciones": -5
+      }
+    }
+  },
+  "paraules_resten": {
+        "nominativ": -9, "subv nom": -9, "=conveni": -9, "convenis": -9, "=convenio": -9, "excluida de concurrencia": -9,
+        "exclosa de concurrencia": -9, "sin concurrencia": -9, "sense concurrencia": -9, "subvencio directa": -6, "subvencion directa": -6, "ajut directe": -6,
+        "desierta": -9, "anulada": -9, "impuesto": -9, "fenomenos meteorologicos": -9, "danos causados": -9, "danys": -5,
+        "canari": -9, "ceuta": -9, "melilla": -9, "sense anim de lucre": -7, "sin animo de lucro": -7, "cooperacio al desenvolupament": -9,
+        "cooperacion al desarrollo": -9, "ajuntaments": -6, "ayuntamientos": -6, "empadronad": -4, "empadronat": -4, "intercentros": -6,
+        "interescolar": -3, "ens locals": -6, "entidades locales": -6, "associacions": -4, "asociaciones": -4, "esport": -8,
+        "deport": -8, "discapaci": -5, "centres especials": -4, "empreses d insercio": -4, "economia social": -4, "cooperativ": -3,
+        "=ampa": -8, "=afa": -8, "escolar": -6, "alumnat": -6, "alumnos": -6, "alumnes": -6,
+        "centres educatius": -6, "infantil": -4, "llibres de text": -9, "menjador": -9, "lloguer": -6, "habitatge": -6,
+        "vivienda": -6, "desempleados": -4, "taxi": -9, "pesc": -7, "ramader": -7, "ganader": -7,
+        "vitivin": -8, "aparadors": -8, "escaparates": -8, "concesion directa": -6, "concessio directa": -6, "aportacion especifica": -9
+      },
+  "ajuts_espanya": [
+    "dron",
+    "=uas",
+    "rpas",
+    "no tripulad",
+    "no tripulat"
+  ],
+  "_ajuda_contractes": "Contractes publics de Catalunya amb el termini obert (Plataforma de contractacio). 'cpv': codis de servei que sumen 5 punts",
+  "contractes": {
+    "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+    "puntuacio_minima": 4,
+    "perfils": {
+      "drons": {
+        "nom": "",
+        "cpv": [
+          "92100",
+          "92110",
+          "92111",
+          "92112",
+          "79961"
+        ],
+        "paraules": {
+        "dron": 8, "=video": 4, "videos": 4, "audiovisual": 3, "fotograf": 3, "filmaci": 4,
+        "enregistrament": 2, "promocio turistica": 3, "spot": 3, "imatges aeries": 8, "videovigil": -20, "videolaring": -20,
+        "manteniment": -6, "subministrament": -6, "suministro": -6, "sonoritz": -6, "lloguer": -5, "=obres": -5,
+        "=obra": -3, "instal lacio": -5, "equips": -3, "plataforma": -4, "teatre": -3, "jornad": -2,
+        "sessions": -3, "escola superior": -9, "arxiu": -3, "digitalitzacio": -3, "fons documental": -6, "gestio documental": -9,
+        "xarxa": -5
+      }
+      }
+    }
+  },
+  "_ajuda_recursos": "Enllacos de la pestanya Recursos. 'lloc' es opcional: nomes surt si es viu alla",
+  "recursos": [
+    {
+      "grup": "Ajuts de l'Estat que hi són sempre",
+      "nom": "Cobrar l'atur de cop (SEPE)",
+      "text": "Pagament únic de la prestació d'atur per començar o invertir com a autònom.",
+      "url": "https://www.sepe.es/HomeSepe/autonomos/capitaliza-tu-prestacion.html",
+      "perfils": [
+        "autonoms",
+        "disseny",
+        "drons"
+      ]
+    },
+    {
+      "grup": "Ajuts de l'Estat que hi són sempre",
+      "nom": "Importass (Seguretat Social)",
+      "text": "Quota reduïda per a altes noves, canvi de base i altres tràmits d'autònom.",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass",
+      "perfils": [
+        "autonoms",
+        "disseny",
+        "drons"
+      ]
+    },
+    {
+      "grup": "Ajuts de l'Estat que hi són sempre",
+      "nom": "Guia d'ajuts de l'Estat per a pimes i autònoms",
+      "text": "Document que el Ministeri d'Indústria manté al dia, amb les convocatòries estatals obertes.",
+      "url": "https://plataformapyme.es/es-es/AyudasPublicas/GuiasDinamicas/Paginas/GuiaAyudas.aspx?CCAA=19",
+      "perfils": [
+        "autonoms",
+        "disseny",
+        "drons"
+      ]
+    },
+    {
+      "grup": "Ajuts de l'Estat que hi són sempre",
+      "nom": "Spain Audiovisual Hub: finançament",
+      "text": "Recull del Govern d'Espanya amb ajuts, avals i programes europeus per a l'audiovisual.",
+      "url": "https://spainaudiovisualhub.digital.gob.es/es/ayuda",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Feina i visibilitat",
+      "nom": "Contractació pública de Catalunya",
+      "text": "Portal oficial amb tots els contractes d'ajuntaments i de la Generalitat.",
+      "url": "https://contractaciopublica.cat/ca/inici",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Feina i visibilitat",
+      "nom": "Contractació del sector públic (Estat)",
+      "text": "Contractes de l'Estat i de la resta d'Espanya.",
+      "url": "https://contrataciondelestado.es/wps/portal/licitaciones",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Feina i visibilitat",
+      "nom": "Directori de la Film Commission",
+      "text": "Directori de professionals de rodatge a Catalunya, amb l'apartat «Pilot de drons».",
+      "url": "https://www.bcncatfilmcommission.com/ca",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Feina i visibilitat",
+      "nom": "Directoris de professionals audiovisuals",
+      "text": "Llista de directoris estatals on es pot donar d'alta el perfil.",
+      "url": "https://spainaudiovisualhub.digital.gob.es/es/directorio/directorio11",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Feina i visibilitat",
+      "nom": "Borses de feina audiovisual",
+      "text": "Recull estatal de webs d'ofertes del sector.",
+      "url": "https://spainaudiovisualhub.digital.gob.es/es/empleo",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Volar i rodar",
+      "nom": "ENAIRE Drones",
+      "text": "Mapa oficial per saber on es pot volar i amb quines condicions.",
+      "url": "https://drones.enaire.es/",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Volar i rodar",
+      "nom": "AESA: drons",
+      "text": "Registre d'operador, formació de pilots i normativa.",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Volar i rodar",
+      "nom": "Rodar a Espanya: tràmits",
+      "text": "Permisos i localitzacions per comunitats.",
+      "url": "https://spainaudiovisualhub.digital.gob.es/es/rodar-en-espana",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Festivals i concursos",
+      "nom": "FilmFreeway: festivals de drons",
+      "text": "Festivals internacionals de cinema fet amb dron. Molts cobren inscripció.",
+      "url": "https://filmfreeway.com/festivals?q=drone",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Festivals i concursos",
+      "nom": "Festhome",
+      "text": "Plataforma per enviar vídeos i curts a festivals.",
+      "url": "https://festhome.com/",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Festivals i concursos",
+      "nom": "Premi I+Dron de la Fundació ENAIRE",
+      "text": "Premi anual a treballs i projectes innovadors sobre drons.",
+      "url": "https://www.fundacionenaire.es/",
+      "perfils": [
+        "drons"
+      ]
+    },
+    {
+      "grup": "Assessorament a prop",
+      "nom": "Consell Comarcal del Pallars Jussà",
+      "text": "Assessorament i consolidació d'empresa, i premi Jove Emprenedor.",
+      "url": "https://serveisperemprendre.gencat.cat/serveis-per-emprendre/en/institution/tremp/consell-comarcal-del-pallars-jussa",
+      "perfils": [
+        "autonoms",
+        "disseny",
+        "drons"
+      ],
+      "lloc": "La Vall Fosca"
+    }
+  ]
+}
