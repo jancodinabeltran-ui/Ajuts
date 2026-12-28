@@ -1,0 +1,49 @@
+name: Cerca diaria
+on:
+  schedule:
+    - cron: "23 4 * * *"   # hora UTC: 5.23 a l'hivern, 6.23 a l'estiu
+  workflow_dispatch:        # boto "Run workflow" per fer-la quan es vulgui
+  push:
+    branches: [main]
+    paths: ["config.json", "plantilla/**", "cercador/**", ".github/workflows/cerca.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: cerca
+  cancel-in-progress: false
+
+jobs:
+  cerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.publica.outputs.page_url }}
+    env:
+      TZ: Europe/Madrid
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "8.0.x"
+      - name: Fa la cerca i genera la web
+        run: dotnet run --project cercador -c Release -- "$GITHUB_WORKSPACE"
+      - name: Desa la memoria al repositori
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dades
+          git diff --cached --quiet || git commit -m "Cerca del dia"
+          git pull --rebase --autostash
+          git push
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web
+      - name: Publica la web
+        id: publica
+        uses: actions/deploy-pages@v5
