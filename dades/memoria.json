@@ -1,5 +1,5 @@
 {
-  "darrera_cerca": "2026-12-28 10:47",
+  "darrera_cerca": "2026-12-29 13:51",
   "ajuts": {
     "BDNS-944743": {
       "clau": "BDNS-944743",
@@ -21841,23 +21841,79 @@
       "nova": false,
       "detall_pendent": false
     },
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692": {
-      "clau": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692",
-      "font": "BOE - Premios",
+    "BDNS-952313": {
+      "clau": "BDNS-952313",
+      "font": "BDNS (totes les administracions)",
+      "es_noticia": false,
+      "titol": "CONVOCATÒRIA DE TRAMITACIÓ ANTICIPADA DE LES SUBVENCIONS DESTINADES A FOMENTAR LA CREACIÓ D'EMPRESES A CASTELLDEFELS PER A L'ANUALITAT 2027",
+      "organ": "AYUNTAMIENTO DE CASTELLDEFELS",
+      "publicacio": "2026-12-28",
+      "inici": "2027-01-07",
+      "fi": "2027-09-30",
+      "oberta_permanent": false,
+      "pressupost": 100000,
+      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
+      "tipus": "Concurrencia competitiva - canónica",
+      "finalitat": "Fomento del Empleo",
+      "regions": [
+        "ES511 - Barcelona"
+      ],
+      "sectors": [
+        "Comercio al por mayor",
+        "Infraestructura informática, tratamiento de datos, alojamiento de datos y otras actividades de servicios de información",
+        "Servicios de comidas y bebidas",
+        "Servicios financieros, excepto seguros y fondos de pensiones",
+        "Servicios personales"
+      ],
+      "codis_sector": [
+        "46",
+        "63",
+        "56",
+        "64",
+        "96"
+      ],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/952313",
+      "perfils": {
+        "autonoms": {
+          "punts": 9,
+          "motius": [
+            "creacio d empreses +4",
+            "creacion de empresa +3",
+            "empreses +1",
+            "empresas +1"
+          ]
+        }
+      },
+      "municipi": "CASTELLDEFELS",
+      "organ_complet": "CASTELLDEFELS · AYUNTAMIENTO DE CASTELLDEFELS",
+      "local": true,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "data_detall": "2026-12-29",
+      "detall_pendent": false
+    },
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915": {
+      "clau": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915",
+      "font": "BOE - Ayudas",
       "es_noticia": true,
-      "titol": "Orden CLT/1143/2026, de 13 de octubre, por la que se concede el Premio Nacional del Cómic, correspondiente al año 2026.",
-      "organ": "BOE - Premios",
-      "publicacio": "2026-10-29",
+      "titol": "Extracto de la Resolución de 23 de diciembre de 2026, de la Presidencia de Puertos del Estado, por la que se aprueba la convocatoria de concesión de ayudas públicas correspondiente al año 2026, en el marco del plan de impulso al emprendimiento para la innovación en el sector portuario \"Puertos 4.0\", en la modalidad de proyectos pre-comerciales",
+      "organ": "BOE - Ayudas",
+      "publicacio": "2026-12-29",
       "oberta_permanent": false,
       "regions": [],
       "sectors": [],
       "codis_sector": [],
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915",
       "perfils": {
-        "disseny": {
+        "autonoms": {
           "punts": 4,
           "motius": [
-            "comic +4"
+            "emprendimiento +4"
           ]
         }
       },
@@ -21866,10 +21922,10 @@
       "estatal": false,
       "contracte": false,
       "espanya": false,
-      "concurs": true,
+      "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": false,
+      "nova": true,
       "detall_pendent": false
     }
   },
@@ -22314,7 +22370,9 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25552": "2026-12-28",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25551": "2026-12-28",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24420": "2026-12-28",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692": "2026-12-28"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692": "2026-12-28",
+    "BDNS-952313": "2026-12-29",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915": "2026-12-29"
   },
   "visibles": [
     "BDNS-944743",
@@ -22334,6 +22392,7 @@
     "BDNS-890300",
     "BDNS-890292",
     "BDNS-890291",
+    "BDNS-952313",
     "BDNS-949903",
     "BDNS-949121",
     "BDNS-946404",
@@ -22751,19 +22810,19 @@
     "https://contractaciopublica.cat/ca/detall-publicacio/ea4e3a86-fca6-4fd6-81dc-4ef077195859/300970828",
     "https://contractaciopublica.cat/ca/detall-publicacio/465a9306-9183-4b55-b31f-52714b4a62be/300970097",
     "https://contractaciopublica.cat/ca/detall-publicacio/39183301-f23c-4ea4-97b8-d2b5129af060/300970214",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39182",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38070",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-37500",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25552",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25551",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24420",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24420"
   ],
   "resum": [
     {
       "nom": "BDNS (totes les administracions)",
-      "revisades": 5850,
-      "seleccionades": 427
+      "revisades": 5858,
+      "seleccionades": 428
     },
     {
       "nom": "RAISC (Generalitat)",
@@ -22772,18 +22831,18 @@
     },
     {
       "nom": "Contractació pública de Catalunya",
-      "revisades": 2587,
+      "revisades": 2544,
       "seleccionades": 7
     },
     {
       "nom": "BOE - Ayudas",
-      "revisades": 69,
-      "seleccionades": 3
+      "revisades": 73,
+      "seleccionades": 4
     },
     {
       "nom": "BOE - Premios",
       "revisades": 32,
-      "seleccionades": 4
+      "seleccionades": 3
     },
     {
       "nom": "PIMEC - Notícies",
