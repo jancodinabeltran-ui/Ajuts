@@ -1,5 +1,5 @@
 {
-  "darrera_cerca": "2026-12-29 13:51",
+  "darrera_cerca": "2026-12-30 13:01",
   "ajuts": {
     "BDNS-944743": {
       "clau": "BDNS-944743",
@@ -21893,7 +21893,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "data_detall": "2026-12-29",
       "detall_pendent": false
     },
@@ -21925,7 +21925,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     }
   },
@@ -22821,7 +22821,7 @@
   "resum": [
     {
       "nom": "BDNS (totes les administracions)",
-      "revisades": 5858,
+      "revisades": 5887,
       "seleccionades": 428
     },
     {
@@ -22831,17 +22831,17 @@
     },
     {
       "nom": "Contractació pública de Catalunya",
-      "revisades": 2544,
+      "revisades": 2570,
       "seleccionades": 7
     },
     {
       "nom": "BOE - Ayudas",
-      "revisades": 73,
+      "revisades": 74,
       "seleccionades": 4
     },
     {
       "nom": "BOE - Premios",
-      "revisades": 32,
+      "revisades": 30,
       "seleccionades": 3
     },
     {
