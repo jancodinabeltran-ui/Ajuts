@@ -1,5 +1,5 @@
 {
-  "darrera_cerca": "2026-12-30 13:01",
+  "darrera_cerca": "2026-12-31 13:32",
   "ajuts": {
     "BDNS-944743": {
       "clau": "BDNS-944743",
@@ -22821,7 +22821,7 @@
   "resum": [
     {
       "nom": "BDNS (totes les administracions)",
-      "revisades": 5887,
+      "revisades": 5912,
       "seleccionades": 428
     },
     {
@@ -22831,12 +22831,12 @@
     },
     {
       "nom": "Contractació pública de Catalunya",
-      "revisades": 2570,
+      "revisades": 2600,
       "seleccionades": 7
     },
     {
       "nom": "BOE - Ayudas",
-      "revisades": 74,
+      "revisades": 77,
       "seleccionades": 4
     },
     {
@@ -22846,7 +22846,7 @@
     },
     {
       "nom": "PIMEC - Notícies",
-      "revisades": 26,
+      "revisades": 27,
       "seleccionades": 0
     }
   ]
