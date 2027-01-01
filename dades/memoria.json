@@ -1,5 +1,5 @@
 {
-  "darrera_cerca": "2026-12-31 13:32",
+  "darrera_cerca": "2027-01-01 13:59",
   "ajuts": {
     "BDNS-944743": {
       "clau": "BDNS-944743",
@@ -6695,53 +6695,6 @@
       "data_detall": "2026-12-28",
       "detall_pendent": false
     },
-    "BDNS-937536": {
-      "clau": "BDNS-937536",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "Concurs de cartells de festa major de Juneda 2024",
-      "organ": "AYUNTAMIENTO DE JUNEDA",
-      "publicacio": "2026-10-23",
-      "inici": "2024-06-28",
-      "fi": "2024-07-16",
-      "oberta_permanent": false,
-      "pressupost": 550,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concurrencia competitiva - canónica",
-      "finalitat": "Cultura",
-      "regions": [
-        "ES513 - Lleida"
-      ],
-      "sectors": [
-        "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
-      ],
-      "codis_sector": [
-        "S"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/937536",
-      "url_bases": "https://www.juneda.cat/",
-      "perfils": {
-        "disseny": {
-          "punts": 10,
-          "motius": [
-            "cartell +5",
-            "carteles +5"
-          ]
-        }
-      },
-      "municipi": "JUNEDA",
-      "organ_complet": "JUNEDA · AYUNTAMIENTO DE JUNEDA",
-      "local": true,
-      "estatal": false,
-      "contracte": false,
-      "espanya": false,
-      "concurs": true,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
     "BDNS-930816": {
       "clau": "BDNS-930816",
       "font": "BDNS (totes les administracions)",
@@ -13399,51 +13352,6 @@
       "data_detall": "2026-12-28",
       "detall_pendent": false
     },
-    "BDNS-907113": {
-      "clau": "BDNS-907113",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "CONVOCATORIA PARA PARTICIPAR EN EL CONCURSO DEL CARTEL ANUNCIADOR DEL CARNAVAL 2026",
-      "organ": "AYUNTAMIENTO DE CHIPIONA",
-      "publicacio": "2026-05-21",
-      "text_termini": "24/07/2025 → 05/11/2025",
-      "oberta_permanent": false,
-      "pressupost": 1000,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concurrencia competitiva - canónica",
-      "finalitat": "Cultura",
-      "regions": [
-        "ES612 - Cádiz"
-      ],
-      "sectors": [
-        "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
-      ],
-      "codis_sector": [
-        "S"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/907113",
-      "url_bases": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2013/11_noviembre/BOP228_28-11-13.pdf#page=7",
-      "perfils": {
-        "disseny": {
-          "punts": 5,
-          "motius": [
-            "cartel +5"
-          ]
-        }
-      },
-      "municipi": "CHIPIONA",
-      "organ_complet": "CHIPIONA · AYUNTAMIENTO DE CHIPIONA",
-      "local": true,
-      "estatal": false,
-      "contracte": false,
-      "espanya": true,
-      "concurs": true,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
     "BDNS-906830": {
       "clau": "BDNS-906830",
       "font": "BDNS (totes les administracions)",
@@ -13904,52 +13812,6 @@
       "espanya": true,
       "concurs": true,
       "fi_segons_text": true,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
-    "BDNS-904996": {
-      "clau": "BDNS-904996",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "Concurso para la elaboración del cartel anunciador de la Feria y Fiestas 2.025",
-      "organ": "AYUNTAMIENTO DE PINÓS, EL/PINOSO",
-      "publicacio": "2026-05-12",
-      "inici": "2025-03-28",
-      "fi": "2025-05-16",
-      "oberta_permanent": false,
-      "pressupost": 400,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concurrencia competitiva - canónica",
-      "finalitat": "Otras Prestaciones económicas",
-      "regions": [
-        "ES521 - Alicante / Alacant"
-      ],
-      "sectors": [
-        "ACTIVIDADES ARTÍSTICAS, DEPORTIVAS Y DE ENTRETENIMIENTO"
-      ],
-      "codis_sector": [
-        "S"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/904996",
-      "url_bases": "https://www.pap.hacienda.gob.es/bdnstrans/inicio",
-      "perfils": {
-        "disseny": {
-          "punts": 5,
-          "motius": [
-            "cartel +5"
-          ]
-        }
-      },
-      "municipi": "PINÓS, EL/PINOSO",
-      "organ_complet": "PINÓS, EL/PINOSO · AYUNTAMIENTO DE PINÓS, EL/PINOSO",
-      "local": true,
-      "estatal": false,
-      "contracte": false,
-      "espanya": true,
-      "concurs": true,
-      "fi_segons_text": false,
       "estat": "",
       "nova": false,
       "data_detall": "2026-12-28",
@@ -21438,42 +21300,6 @@
       "nova": false,
       "detall_pendent": false
     },
-    "https://contractaciopublica.cat/ca/detall-publicacio/3f5ebc19-f92a-47b8-ab9a-eb99b349f965/300947593": {
-      "clau": "https://contractaciopublica.cat/ca/detall-publicacio/3f5ebc19-f92a-47b8-ab9a-eb99b349f965/300947593",
-      "font": "Contractació pública de Catalunya",
-      "es_noticia": false,
-      "titol": "26/049 Servei d’enregistrament i documentació audiovisual dels actes, esdeveniments i elements d’interès comunicatiu per al Departament de Comunicació de l’Institut Municipal de l’Habitatge i Rehabilitació de Barcelona.",
-      "organ": "Institut Municipal de l'Habitatge i Rehabilitació de Barcelona",
-      "publicacio": "2026-12-10",
-      "fi": "2026-12-31",
-      "oberta_permanent": false,
-      "pressupost": 72621.91,
-      "tipus": "Obert",
-      "regions": [],
-      "sectors": [],
-      "codis_sector": [],
-      "url": "https://contractaciopublica.cat/ca/detall-publicacio/3f5ebc19-f92a-47b8-ab9a-eb99b349f965/300947593",
-      "perfils": {
-        "drons": {
-          "punts": 10,
-          "motius": [
-            "audiovisual +3",
-            "enregistrament +2",
-            "tipus de servei +5"
-          ]
-        }
-      },
-      "organ_complet": "Institut Municipal de l'Habitatge i Rehabilitació de Barcelona",
-      "local": false,
-      "estatal": false,
-      "contracte": true,
-      "espanya": false,
-      "concurs": false,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "detall_pendent": false
-    },
     "https://contractaciopublica.cat/ca/detall-publicacio/e2dd3c09-19d6-4b77-acce-8436a06ac2dd/300965876": {
       "clau": "https://contractaciopublica.cat/ca/detall-publicacio/e2dd3c09-19d6-4b77-acce-8436a06ac2dd/300965876",
       "font": "Contractació pública de Catalunya",
@@ -21927,6 +21753,1227 @@
       "estat": "",
       "nova": false,
       "detall_pendent": false
+    },
+    "BDNS-836449": {
+      "clau": "BDNS-836449",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Fomentar la participació dels i les joves a través del debat i la reflexió davant l'imaginari audiovisual",
+      "organ": "INSTITUT CATALÀ DE LES DONES (ICD)",
+      "inici": "2025-01-01",
+      "fi": "2025-05-27",
+      "oberta_permanent": false,
+      "pressupost": 20270.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció sense concurrència (directa, nominativa)",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/836449",
+      "url_bases": "https://economia.gencat.cat/ca/ambits-actuacio/ajuts-subvencions/plans-estrategics/",
+      "perfils": {
+        "drons": {
+          "punts": 4,
+          "motius": [
+            "audiovisual +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-819125": {
+      "clau": "BDNS-819125",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució CLT//2025, de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, per a la producció de curtmetratges cinematogràfics",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-03-17",
+      "inici": "2025-03-18",
+      "fi": "2025-04-07",
+      "oberta_permanent": false,
+      "pressupost": 400000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/819125",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8647/1901162.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1009088",
+      "perfils": {
+        "drons": {
+          "punts": 10,
+          "motius": [
+            "cortometraj +5",
+            "curtmetratg +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-819128": {
+      "clau": "BDNS-819128",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució CLT//2025, de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, per al desenvolupament de projectes audiovisuals",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-03-17",
+      "inici": "2025-03-18",
+      "fi": "2025-04-07",
+      "oberta_permanent": false,
+      "pressupost": 2200000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/819128",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8661/1904838.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1009135",
+      "perfils": {
+        "drons": {
+          "punts": 4,
+          "motius": [
+            "audiovisual +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-819492": {
+      "clau": "BDNS-819492",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució CLT//2025, de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, a esdeveniments d'arts visuals d'alt interès cultural i de caràcter estratègic",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-03-17",
+      "inici": "2025-03-17",
+      "fi": "2025-04-07",
+      "oberta_permanent": false,
+      "pressupost": 900000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/819492",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8848/1954304.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1009148",
+      "perfils": {
+        "disseny": {
+          "punts": 13,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "cultura +2",
+            "cultural +1"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-819787": {
+      "clau": "BDNS-819787",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": ".Resolució de convocatòria per a la concessió de subvencions a projectes d'internacionalització d'empreses i entitats de l'àmbit del videojoc, o que contribueixin a la presència de productes o serveis digitals interactius culturals a l'exterior",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-04-01",
+      "inici": "2025-04-01",
+      "fi": "2025-04-15",
+      "oberta_permanent": false,
+      "pressupost": 120000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/819787",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8932/1978795.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1010475",
+      "perfils": {
+        "disseny": {
+          "punts": 6,
+          "motius": [
+            "cultura +2",
+            "cultural +1",
+            "videojoc +3"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-819984": {
+      "clau": "BDNS-819984",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució CLT/ /2025, convocatòria concessió subvencions, en concurrència competitiva, per als projectes en llengua catalana o occitana que articulin els sectors professionals en els àmbits de les arts escèniques, la música i les arts visuals",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-03-24",
+      "inici": "2025-03-24",
+      "fi": "2025-04-07",
+      "oberta_permanent": false,
+      "pressupost": 1846000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/819984",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8969/1987141.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1009747",
+      "perfils": {
+        "disseny": {
+          "punts": 5,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-826496": {
+      "clau": "BDNS-826496",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, a projectes d'internacionalització d'empreses audiovisuals que contribueixin a la comercialització de la producció audiovisual",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-04-15",
+      "inici": "2025-04-16",
+      "fi": "2025-04-29",
+      "oberta_permanent": false,
+      "pressupost": 220000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/826496",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8360/1839785.pdf",
+      "url_diari": "https://dogc.gencat.cat/es/document-del-dogc/index.html?documentId=1011748",
+      "perfils": {
+        "drons": {
+          "punts": 4,
+          "motius": [
+            "audiovisual +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-827043": {
+      "clau": "BDNS-827043",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, a projectes empresarials d'emprenedoria cultural",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-04-28",
+      "inici": "2025-04-29",
+      "fi": "2025-05-22",
+      "oberta_permanent": false,
+      "pressupost": 625000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/827043",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9221/2042176.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1012635",
+      "perfils": {
+        "autonoms": {
+          "punts": 8,
+          "motius": [
+            "emprened +4",
+            "emprendimiento +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-837795": {
+      "clau": "BDNS-837795",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució de convocatòria per a la concessió, en règim de concurrència competitiva, dels Premis Shortcat als millors curtmetratges cinematogràfics",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-06-19",
+      "inici": "2025-06-20",
+      "fi": "2025-07-03",
+      "oberta_permanent": false,
+      "pressupost": 24000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/837795",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9403/2085529.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017258",
+      "perfils": {
+        "drons": {
+          "punts": 10,
+          "motius": [
+            "cortometraj +5",
+            "curtmetratg +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": true,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-839141": {
+      "clau": "BDNS-839141",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, per a la producció d'obres audiovisuals documentals",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-06-18",
+      "inici": "2025-06-19",
+      "fi": "2025-07-14",
+      "oberta_permanent": false,
+      "pressupost": 2650000.01,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/839141",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9185/2033548.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017089",
+      "perfils": {
+        "drons": {
+          "punts": 10,
+          "motius": [
+            "audiovisual +4",
+            "documentals +3",
+            "documentales +3"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-841230": {
+      "clau": "BDNS-841230",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució convocatòria concessió de subvencions, en règim de concurrència competitiva, per als projectes en llengua catalana o occitana que articulin els sectors professionals en els àmbits de les arts escèniques, la música i les arts visuals",
+      "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+      "publicacio": "2025-06-25",
+      "inici": "2025-06-25",
+      "fi": "2025-07-08",
+      "oberta_permanent": false,
+      "pressupost": 40000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/841230",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8969/1987141.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017660",
+      "perfils": {
+        "disseny": {
+          "punts": 5,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-832825": {
+      "clau": "BDNS-832825",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Suvvencions per a projectes d'innovació tecnològica de pimes",
+      "organ": "AGÈNCIA PER A LA COMPETITIVITAT DE L'EMPRESA (ACCIÓ)",
+      "publicacio": "2025-05-22",
+      "fi": "2025-07-22",
+      "oberta_permanent": false,
+      "pressupost": 5000000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/832825",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9391/2082765.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1014566",
+      "perfils": {
+        "autonoms": {
+          "punts": 6,
+          "motius": [
+            "pime +3",
+            "pyme +3"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-813567": {
+      "clau": "BDNS-813567",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució per la qual s’obre la convocatòria de l’any 2025 per a la concessió de subvencions en règim de concurrència competitiva per a projectes de residències internacionals en l'àmbit de les arts visuals, les arts escèniques, el cinema, la música, el d",
+      "organ": "Consorci de l'Institut Ramon Llull",
+      "publicacio": "2025-02-12",
+      "inici": "2025-02-17",
+      "fi": "2025-03-05",
+      "oberta_permanent": false,
+      "pressupost": 335000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/813567",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1004713",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1006222",
+      "perfils": {
+        "disseny": {
+          "punts": 5,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-813333": {
+      "clau": "BDNS-813333",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució per la qual s’obre la 1a convocatòria 2025 per a la concessió de subvencions en règim de concurrència competitiva a la mobilitat per a dur a terme activitats en l'àmbit de les arts visuals, el disseny i l'arquitectura",
+      "organ": "Consorci de l'Institut Ramon Llull",
+      "publicacio": "2025-02-12",
+      "inici": "2025-02-27",
+      "fi": "2025-03-13",
+      "oberta_permanent": false,
+      "pressupost": 80000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/813333",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1004713",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1006207",
+      "perfils": {
+        "disseny": {
+          "punts": 20,
+          "motius": [
+            "disseny +5",
+            "diseno +5",
+            "arts visuals +5",
+            "artes visuales +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-813471": {
+      "clau": "BDNS-813471",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució per la qual s’obre la convocatòria 2025 per a la concessió de subvencions en règim de concurrència competitiva per a la programació internacional de la creació artística catalana en l’àmbit de les arts visuals, el disseny i l’arquitectura",
+      "organ": "Consorci de l'Institut Ramon Llull",
+      "publicacio": "2025-02-12",
+      "inici": "2025-02-17",
+      "fi": "2025-03-10",
+      "oberta_permanent": false,
+      "pressupost": 340000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/813471",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1004713",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1006237",
+      "perfils": {
+        "disseny": {
+          "punts": 26,
+          "motius": [
+            "disseny +5",
+            "diseno +5",
+            "creacio artistica +3",
+            "arts visuals +5",
+            "artes visuales +5",
+            "artist +3"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-838078": {
+      "clau": "BDNS-838078",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució per la qual s’obre la 2a convocatòria 2025 per a la concessió de subvencions en règim de concurrència competitiva a la mobilitat per a dur a terme activitats en l'àmbit de les arts visuals, el disseny i l'arquitectura",
+      "organ": "Consorci de l'Institut Ramon Llull",
+      "publicacio": "2025-06-12",
+      "inici": "2025-06-16",
+      "fi": "2025-07-01",
+      "oberta_permanent": false,
+      "pressupost": 120000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/838078",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/index.html?documentId=1004713",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1016559",
+      "perfils": {
+        "disseny": {
+          "punts": 20,
+          "motius": [
+            "disseny +5",
+            "diseno +5",
+            "arts visuals +5",
+            "artes visuales +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-868817": {
+      "clau": "BDNS-868817",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Resolució per la qual es resol la sol·licitud de subvenció per a la impartició de docència d'estudis catalans a la Universitat Nacional Autònoma de Mèxic durant el curs 2025-2026.",
+      "organ": "Consorci de l'Institut Ramon Llull",
+      "inici": "2025-01-01",
+      "fi": "2025-11-07",
+      "oberta_permanent": false,
+      "pressupost": 20000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció sense concurrència (directa, nominativa)",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/868817",
+      "url_bases": "https://economia.gencat.cat/ca/ambits-actuacio/ajuts-subvencions/plans-estrategics/",
+      "perfils": {
+        "autonoms": {
+          "punts": 5,
+          "motius": [
+            "autonom +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-808892": {
+      "clau": "BDNS-808892",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a projectes de caràcter professional en l'àmbit de les arts visuals",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-01-20",
+      "inici": "2025-01-21",
+      "fi": "2025-02-05",
+      "oberta_permanent": false,
+      "pressupost": 1500000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/808892",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8379/1844042.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1004267",
+      "perfils": {
+        "disseny": {
+          "punts": 10,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-808901": {
+      "clau": "BDNS-808901",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a l'organització d'activitats de difusió de les arts visuals i arts escèniques a través de festivals, cicles i esdeveniments similars",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-01-20",
+      "inici": "2025-01-21",
+      "fi": "2025-02-05",
+      "oberta_permanent": false,
+      "pressupost": 4000000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/808901",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8916/1975027.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1004262",
+      "perfils": {
+        "disseny": {
+          "punts": 6,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "festival -4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-817991": {
+      "clau": "BDNS-817991",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de beques per a la creació artística, la recerca i la innovació en els àmbits de les arts visuals, de les arts escèniques, de la música, del pensament i dels jocs de taula",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-03-10",
+      "inici": "2025-03-11",
+      "fi": "2025-03-26",
+      "oberta_permanent": false,
+      "pressupost": 1600000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/817991",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9360/2074045.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1008443",
+      "perfils": {
+        "disseny": {
+          "punts": 11,
+          "motius": [
+            "creacio artistica +3",
+            "arts visuals +5",
+            "artes visuales +5",
+            "artist +3",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-820757": {
+      "clau": "BDNS-820757",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a projectes de suport a la recerca i la creació d'arts escèniques i arts visuals de caràcter professional",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-03-24",
+      "inici": "2025-03-25",
+      "fi": "2025-04-09",
+      "oberta_permanent": false,
+      "pressupost": 1200000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/820757",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8886/1966549.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1009702",
+      "perfils": {
+        "disseny": {
+          "punts": 10,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-823076": {
+      "clau": "BDNS-823076",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de beques per a la formació i el perfeccionament en els àmbits de les arts visuals, de les arts escèniques, de la música, del pensament i dels nous sectors creatius",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-03-31",
+      "inici": "2025-04-01",
+      "fi": "2025-05-06",
+      "oberta_permanent": false,
+      "pressupost": 147000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/823076",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8930/1978242.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1010301",
+      "perfils": {
+        "disseny": {
+          "punts": 9,
+          "motius": [
+            "creativ +4",
+            "arts visuals +5",
+            "artes visuales +5",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-825013": {
+      "clau": "BDNS-825013",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de beques Propulsió per a la creació de sèries de vídeos en català o en occità, aranès a l'Aran, per a xarxes socials per a l'any 2025",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-04-09",
+      "inici": "2025-04-10",
+      "fi": "2025-04-30",
+      "oberta_permanent": false,
+      "pressupost": 432000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/825013",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9382/2080440.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/index.html?documentId=1011183",
+      "perfils": {
+        "drons": {
+          "punts": 9,
+          "motius": [
+            "video +5",
+            "xarxes socials +2",
+            "redes sociales +2"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-827052": {
+      "clau": "BDNS-827052",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a programes d'incubació de projectes en l'àmbit de la creativitat digital",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-04-22",
+      "inici": "2025-04-23",
+      "fi": "2025-05-08",
+      "oberta_permanent": false,
+      "pressupost": 450000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/827052",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/9383/2080815.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1012259",
+      "perfils": {
+        "disseny": {
+          "punts": 4,
+          "motius": [
+            "creativ +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-870729": {
+      "clau": "BDNS-870729",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a projectes de caràcter professional en l'àmbit de les arts visuals",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-12-01",
+      "inici": "2025-12-02",
+      "fi": "2025-12-18",
+      "oberta_permanent": false,
+      "pressupost": 1500000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/870729",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8379/1844042.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1030750",
+      "perfils": {
+        "disseny": {
+          "punts": 10,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-871443": {
+      "clau": "BDNS-871443",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a les activitats dels centres de creació i producció d'arts escèniques, música i arts visuals de caràcter professional en equipaments de titularitat pública",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-12-04",
+      "inici": "2025-12-05",
+      "fi": "2026-02-26",
+      "oberta_permanent": false,
+      "pressupost": 6000000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/871443",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8680/1911619.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1031144",
+      "perfils": {
+        "disseny": {
+          "punts": 5,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "music -5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-871045": {
+      "clau": "BDNS-871045",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de subvencions per a l'organització d'activitats de difusió de les arts visuals i arts escèniques a través de festivals, cicles i esdeveniments similars",
+      "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+      "publicacio": "2025-12-02",
+      "inici": "2025-12-03",
+      "fi": "2025-12-18",
+      "oberta_permanent": false,
+      "pressupost": 5000000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/871045",
+      "url_bases": "https://portaldogc.gencat.cat/utilsEADOP/PDF/8916/1975027.pdf",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1030884",
+      "perfils": {
+        "disseny": {
+          "punts": 6,
+          "motius": [
+            "arts visuals +5",
+            "artes visuales +5",
+            "festival -4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-842448": {
+      "clau": "BDNS-842448",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Ajuts destinats a l'aplicació del desenvolupament local participatiu Leader en el marc del Programa de desenvolupament rural de Catalunya PEPAC 2023-2027",
+      "organ": "Departament d'Agricultura, Ramaderia, Pesca i Alimentació",
+      "publicacio": "2025-07-15",
+      "fi": "2025-09-30",
+      "oberta_permanent": false,
+      "pressupost": 7000000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/842448",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=991121",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1019608",
+      "perfils": {
+        "autonoms": {
+          "punts": 8,
+          "motius": [
+            "desenvolupament local participat +5",
+            "leader +3"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-845745": {
+      "clau": "BDNS-845745",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Subvencions per al desenvolupament del programa Consolida't, de suport a la consolidació, l'enfortiment i la reinvenció del treball autònom a Catalunya",
+      "organ": "DEPARTAMENT D'EMPRESA I TREBALL",
+      "publicacio": "2025-07-16",
+      "fi": "2025-09-16",
+      "oberta_permanent": false,
+      "pressupost": 1500000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/845745",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/index.html?documentId=1015694",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1019747",
+      "perfils": {
+        "autonoms": {
+          "punts": 11,
+          "motius": [
+            "autonom +5",
+            "treball autonom +2",
+            "consolida t +4"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-853964": {
+      "clau": "BDNS-853964",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "Convocatòria de concessió de subvencions de l'any 2025 per afavorir l'autoocupació de joves en el marc del Programa FSE+",
+      "organ": "DEPARTAMENT D'EMPRESA I TREBALL",
+      "publicacio": "2025-09-02",
+      "inici": "2025-09-08",
+      "fi": "2025-09-25",
+      "oberta_permanent": false,
+      "pressupost": 14375000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/853964",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/index.html?documentId=981327",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1023589",
+      "perfils": {
+        "autonoms": {
+          "punts": 10,
+          "motius": [
+            "autoocupacio +5",
+            "autoempleo +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
+    },
+    "BDNS-850085": {
+      "clau": "BDNS-850085",
+      "font": "RAISC (Generalitat)",
+      "es_noticia": false,
+      "titol": "subvencions per al desenvolupament del programa TU+1 de foment de la contractació indefinida d'una persona treballadora per part de les persones treballadores autònomes sense treballadors/es al seu càrrec",
+      "organ": "DEPARTAMENT D'EMPRESA I TREBALL",
+      "publicacio": "2025-08-07",
+      "inici": "2025-09-08",
+      "fi": "2025-09-25",
+      "oberta_permanent": false,
+      "pressupost": 13900000.00,
+      "instrument": "Subvenció i lliurament dinerari sense contraprest.",
+      "tipus": "Subvenció amb concurrència",
+      "regions": [],
+      "sectors": [],
+      "codis_sector": [],
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/850085",
+      "url_bases": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1017367",
+      "url_diari": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1022016",
+      "perfils": {
+        "autonoms": {
+          "punts": 5,
+          "motius": [
+            "autonom +5"
+          ]
+        }
+      },
+      "organ_complet": "",
+      "local": false,
+      "estatal": false,
+      "contracte": false,
+      "espanya": false,
+      "concurs": false,
+      "fi_segons_text": false,
+      "estat": "",
+      "nova": true,
+      "detall_pendent": false
     }
   },
   "primer_cop": {
@@ -22372,7 +23419,38 @@
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24420": "2026-12-28",
     "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-22692": "2026-12-28",
     "BDNS-952313": "2026-12-29",
-    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915": "2026-12-29"
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915": "2026-12-29",
+    "BDNS-836449": "2027-01-01",
+    "BDNS-819125": "2027-01-01",
+    "BDNS-819128": "2027-01-01",
+    "BDNS-819492": "2027-01-01",
+    "BDNS-819787": "2027-01-01",
+    "BDNS-819984": "2027-01-01",
+    "BDNS-826496": "2027-01-01",
+    "BDNS-827043": "2027-01-01",
+    "BDNS-837795": "2027-01-01",
+    "BDNS-839141": "2027-01-01",
+    "BDNS-841230": "2027-01-01",
+    "BDNS-832825": "2027-01-01",
+    "BDNS-813567": "2027-01-01",
+    "BDNS-813333": "2027-01-01",
+    "BDNS-813471": "2027-01-01",
+    "BDNS-838078": "2027-01-01",
+    "BDNS-868817": "2027-01-01",
+    "BDNS-808892": "2027-01-01",
+    "BDNS-808901": "2027-01-01",
+    "BDNS-817991": "2027-01-01",
+    "BDNS-820757": "2027-01-01",
+    "BDNS-823076": "2027-01-01",
+    "BDNS-825013": "2027-01-01",
+    "BDNS-827052": "2027-01-01",
+    "BDNS-870729": "2027-01-01",
+    "BDNS-871443": "2027-01-01",
+    "BDNS-871045": "2027-01-01",
+    "BDNS-842448": "2027-01-01",
+    "BDNS-845745": "2027-01-01",
+    "BDNS-853964": "2027-01-01",
+    "BDNS-850085": "2027-01-01"
   },
   "visibles": [
     "BDNS-944743",
@@ -22492,7 +23570,6 @@
     "BDNS-946883",
     "BDNS-945034",
     "BDNS-944839",
-    "BDNS-937536",
     "BDNS-930816",
     "BDNS-928301",
     "BDNS-927967",
@@ -22635,7 +23712,6 @@
     "BDNS-907412",
     "BDNS-907272",
     "BDNS-907263",
-    "BDNS-907113",
     "BDNS-906830",
     "BDNS-906328",
     "BDNS-906326",
@@ -22646,7 +23722,6 @@
     "BDNS-905942",
     "BDNS-905420",
     "BDNS-905030",
-    "BDNS-904996",
     "BDNS-904737",
     "BDNS-903715",
     "BDNS-903659",
@@ -22803,8 +23878,38 @@
     "BDNS-885822",
     "BDNS-873066",
     "BDNS-872472",
+    "BDNS-836449",
+    "BDNS-819125",
+    "BDNS-819128",
+    "BDNS-819492",
+    "BDNS-819787",
+    "BDNS-819984",
+    "BDNS-826496",
+    "BDNS-827043",
+    "BDNS-837795",
+    "BDNS-839141",
+    "BDNS-841230",
+    "BDNS-832825",
+    "BDNS-813567",
+    "BDNS-813333",
+    "BDNS-813471",
+    "BDNS-838078",
+    "BDNS-868817",
+    "BDNS-808892",
+    "BDNS-808901",
+    "BDNS-817991",
+    "BDNS-820757",
+    "BDNS-823076",
+    "BDNS-825013",
+    "BDNS-827052",
+    "BDNS-870729",
+    "BDNS-871443",
+    "BDNS-871045",
+    "BDNS-842448",
+    "BDNS-845745",
+    "BDNS-853964",
+    "BDNS-850085",
     "https://contractaciopublica.cat/ca/detall-publicacio/3e4386c7-ffee-4f43-9d4c-1fb6c346ecf6/300885620",
-    "https://contractaciopublica.cat/ca/detall-publicacio/3f5ebc19-f92a-47b8-ab9a-eb99b349f965/300947593",
     "https://contractaciopublica.cat/ca/detall-publicacio/e2dd3c09-19d6-4b77-acce-8436a06ac2dd/300965876",
     "https://contractaciopublica.cat/ca/detall-publicacio/b0091d36-8e23-4598-aee9-962117b590f8/300970769",
     "https://contractaciopublica.cat/ca/detall-publicacio/ea4e3a86-fca6-4fd6-81dc-4ef077195859/300970828",
@@ -22821,22 +23926,22 @@
   "resum": [
     {
       "nom": "BDNS (totes les administracions)",
-      "revisades": 5912,
-      "seleccionades": 428
+      "revisades": 5900,
+      "seleccionades": 425
     },
     {
       "nom": "RAISC (Generalitat)",
-      "revisades": 438,
-      "seleccionades": 0
+      "revisades": 1002,
+      "seleccionades": 31
     },
     {
       "nom": "Contractació pública de Catalunya",
-      "revisades": 2600,
-      "seleccionades": 7
+      "revisades": 2602,
+      "seleccionades": 6
     },
     {
       "nom": "BOE - Ayudas",
-      "revisades": 77,
+      "revisades": 78,
       "seleccionades": 4
     },
     {
