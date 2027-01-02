@@ -1,5 +1,5 @@
 {
-  "darrera_cerca": "2027-01-01 13:59",
+  "darrera_cerca": "2027-01-02 12:40",
   "ajuts": {
     "BDNS-944743": {
       "clau": "BDNS-944743",
@@ -6452,52 +6452,6 @@
       },
       "organ_complet": "CATALUÑA · INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
       "local": false,
-      "estatal": false,
-      "contracte": false,
-      "espanya": false,
-      "concurs": false,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
-    "BDNS-872032": {
-      "clau": "BDNS-872032",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "Promoció turística de la Val d`Aran a les xarxes socials",
-      "organ": "DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "publicacio": "2025-12-01",
-      "inici": "2025-01-01",
-      "fi": "2025-12-31",
-      "oberta_permanent": false,
-      "pressupost": 88000,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concesión directa - instrumental",
-      "finalitat": "Comercio, Turismo y Pymes",
-      "regions": [
-        "ES513 - Lleida"
-      ],
-      "sectors": [
-        "Administración pública y de la política económica, social y medioambiental"
-      ],
-      "codis_sector": [
-        "84.1"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/872032",
-      "url_bases": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2025/58/20255802322.pdf",
-      "perfils": {
-        "drons": {
-          "punts": 4,
-          "motius": [
-            "xarxes socials +2",
-            "promocio turistica +2"
-          ]
-        }
-      },
-      "organ_complet": "DIPUTACIÓN PROV. DE LLEIDA · DIPUTACIÓN PROVINCIAL DE LLEIDA",
-      "local": true,
       "estatal": false,
       "contracte": false,
       "espanya": false,
@@ -18232,102 +18186,6 @@
       "data_detall": "2026-12-28",
       "detall_pendent": false
     },
-    "BDNS-872189": {
-      "clau": "BDNS-872189",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "XLIV Concurs del cartell anunciador de les festes de Moros i Cristians 2026.",
-      "organ": "AYUNTAMIENTO DE MURO DE ALCOY",
-      "publicacio": "2025-12-01",
-      "fi": "2026-01-30",
-      "oberta_permanent": false,
-      "pressupost": 1000,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concurrencia competitiva - canónica",
-      "finalitat": "Cultura",
-      "regions": [
-        "ES521 - Alicante / Alacant"
-      ],
-      "sectors": [
-        "Actividades de bibliotecas, archivos, museos y otras actividades culturales",
-        "Actividades de creación artística y artes escénicas"
-      ],
-      "codis_sector": [
-        "91",
-        "90"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/872189",
-      "url_bases": "http://www.dip-alicante.es/bop2/pdftotal/2006/04/15-04-06.pdf#page=22",
-      "perfils": {
-        "disseny": {
-          "punts": 5,
-          "motius": [
-            "cartell +5"
-          ]
-        }
-      },
-      "municipi": "MURO DE ALCOY",
-      "organ_complet": "MURO DE ALCOY · AYUNTAMIENTO DE MURO DE ALCOY",
-      "local": true,
-      "estatal": false,
-      "contracte": false,
-      "espanya": true,
-      "concurs": true,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
-    "BDNS-871888": {
-      "clau": "BDNS-871888",
-      "font": "BDNS (totes les administracions)",
-      "es_noticia": false,
-      "titol": "SUBVENCIÓN Á UNIVERSIDADE DA CORUÑA PARA ORGANIZAR DE MANEIRA CONXUNTA UN CONCURSO DE DISEÑO DO CARTEL DA I FEIRA DE EDUCACIÓN E FORMACIÓN DE FERROL",
-      "organ": "AYUNTAMIENTO DE FERROL",
-      "publicacio": "2025-12-01",
-      "inici": "2025-01-01",
-      "fi": "2025-12-31",
-      "oberta_permanent": false,
-      "pressupost": 250,
-      "instrument": "SUBVENCIÓN Y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
-      "tipus": "Concesión directa - instrumental",
-      "finalitat": "Educación",
-      "regions": [
-        "ES111 - A Coruña"
-      ],
-      "sectors": [
-        "Actividades deportivas, recreativas y de entretenimiento",
-        "Educación"
-      ],
-      "codis_sector": [
-        "93",
-        "85"
-      ],
-      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/871888",
-      "url_bases": "https://traductor.dacoruna.gal/fron-trad/urlTranslate.php?direccion3=gl-es&inurl=https://bop.dacoruna.gal/bopportal/publicado/2024/10/03/2024_0000006785.html",
-      "perfils": {
-        "disseny": {
-          "punts": 10,
-          "motius": [
-            "diseno +5",
-            "cartel +5"
-          ]
-        }
-      },
-      "municipi": "FERROL",
-      "organ_complet": "FERROL · AYUNTAMIENTO DE FERROL",
-      "local": true,
-      "estatal": false,
-      "contracte": false,
-      "espanya": true,
-      "concurs": true,
-      "fi_segons_text": false,
-      "estat": "",
-      "nova": false,
-      "data_detall": "2026-12-28",
-      "detall_pendent": false
-    },
     "BDNS-872650": {
       "clau": "BDNS-872650",
       "font": "BDNS (totes les administracions)",
@@ -21787,7 +21645,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-819125": {
@@ -21826,7 +21684,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-819128": {
@@ -21864,7 +21722,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-819492": {
@@ -21905,7 +21763,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-819787": {
@@ -21945,7 +21803,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-819984": {
@@ -21985,7 +21843,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-826496": {
@@ -22023,7 +21881,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-827043": {
@@ -22062,7 +21920,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-837795": {
@@ -22101,7 +21959,7 @@
       "concurs": true,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-839141": {
@@ -22141,7 +21999,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-841230": {
@@ -22181,7 +22039,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-832825": {
@@ -22219,7 +22077,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-813567": {
@@ -22259,7 +22117,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-813333": {
@@ -22300,7 +22158,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-813471": {
@@ -22343,7 +22201,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-838078": {
@@ -22384,7 +22242,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-868817": {
@@ -22420,7 +22278,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-808892": {
@@ -22459,7 +22317,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-808901": {
@@ -22499,7 +22357,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-817991": {
@@ -22541,7 +22399,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-820757": {
@@ -22580,7 +22438,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-823076": {
@@ -22621,7 +22479,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-825013": {
@@ -22661,7 +22519,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-827052": {
@@ -22699,7 +22557,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-870729": {
@@ -22738,7 +22596,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-871443": {
@@ -22778,7 +22636,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-871045": {
@@ -22818,7 +22676,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-842448": {
@@ -22856,7 +22714,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-845745": {
@@ -22895,7 +22753,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-853964": {
@@ -22934,7 +22792,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     },
     "BDNS-850085": {
@@ -22972,7 +22830,7 @@
       "concurs": false,
       "fi_segons_text": false,
       "estat": "",
-      "nova": true,
+      "nova": false,
       "detall_pendent": false
     }
   },
@@ -23565,7 +23423,6 @@
     "BDNS-873570",
     "BDNS-873432",
     "BDNS-873150",
-    "BDNS-872032",
     "BDNS-949441",
     "BDNS-946883",
     "BDNS-945034",
@@ -23814,8 +23671,6 @@
     "BDNS-873943",
     "BDNS-872874",
     "BDNS-872484",
-    "BDNS-872189",
-    "BDNS-871888",
     "BDNS-872650",
     "BDNS-946411",
     "BDNS-945971",
@@ -23926,8 +23781,8 @@
   "resum": [
     {
       "nom": "BDNS (totes les administracions)",
-      "revisades": 5900,
-      "seleccionades": 425
+      "revisades": 5859,
+      "seleccionades": 422
     },
     {
       "nom": "RAISC (Generalitat)",
@@ -23941,13 +23796,15 @@
     },
     {
       "nom": "BOE - Ayudas",
-      "revisades": 78,
-      "seleccionades": 4
+      "revisades": 0,
+      "seleccionades": 0,
+      "error": "La web no ha respost a temps"
     },
     {
       "nom": "BOE - Premios",
-      "revisades": 30,
-      "seleccionades": 3
+      "revisades": 0,
+      "seleccionades": 0,
+      "error": "La web no ha respost a temps"
     },
     {
       "nom": "PIMEC - Notícies",
